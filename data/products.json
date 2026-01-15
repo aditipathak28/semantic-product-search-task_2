@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Student Laptop Pro",
+    "description": "Compact laptop suitable for online classes and assignments",
+    "price": 42000,
+    "category": "electronics"
+  },
+  {
+    "name": "Ultrabook Laptop",
+    "description": "Slim and portable laptop with long battery life",
+    "price": 58000,
+    "category": "electronics"
+  },
+  {
+    "name": "Gaming Laptop Plus",
+    "description": "Mid-range gaming laptop with enhanced cooling",
+    "price": 72000,
+    "category": "electronics"
+  },
+  {
+    "name": "Business Laptop",
+    "description": "Reliable laptop for professional and office work",
+    "price": 62000,
+    "category": "electronics"
+  },
+  {
+    "name": "Convertible Laptop",
+    "description": "2-in-1 laptop with touchscreen and tablet mode",
+    "price": 55000,
+    "category": "electronics"
+  },
+  {
+    "name": "Budget Smartphone Plus",
+    "description": "Smartphone with large display and decent performance",
+    "price": 18000,
+    "category": "electronics"
+  },
+  {
+    "name": "Midrange Smartphone",
+    "description": "Balanced smartphone with good camera and speed",
+    "price": 25000,
+    "category": "electronics"
+  },
+  {
+    "name": "Flagship Smartphone",
+    "description": "High-end smartphone with premium features",
+    "price": 75000,
+    "category": "electronics"
+  },
+  {
+    "name": "Wireless Earbuds",
+    "description": "Compact earbuds with touch controls",
+    "price": 2500,
+    "category": "electronics"
+  },
+  {
+    "name": "Noise Cancelling Headphones",
+    "description": "Over-ear headphones with active noise cancellation",
+    "price": 9000,
+    "category": "electronics"
+  },
+  {
+    "name": "Smartwatch Basic",
+    "description": "Fitness-focused smartwatch with step tracking",
+    "price": 4000,
+    "category": "electronics"
+  },
+  {
+    "name": "Smartwatch Advanced",
+    "description": "Smartwatch with heart rate and sleep monitoring",
+    "price": 8500,
+    "category": "electronics"
+  },
+  {
+    "name": "Bluetooth Speaker Mini",
+    "description": "Portable speaker with clear sound output",
+    "price": 2000,
+    "category": "electronics"
+  },
+  {
+    "name": "Bluetooth Speaker Pro",
+    "description": "High-power speaker with deep bass",
+    "price": 7000,
+    "category": "electronics"
+  },
+  {
+    "name": "Tablet 8 Inch",
+    "description": "Compact tablet for reading and browsing",
+    "price": 12000,
+    "category": "electronics"
+  },
+  {
+    "name": "Tablet 10 Inch",
+    "description": "Large screen tablet for entertainment and work",
+    "price": 22000,
+    "category": "electronics"
+  },
+  {
+    "name": "Mechanical Keyboard",
+    "description": "Durable keyboard with tactile switches",
+    "price": 4500,
+    "category": "electronics"
+  },
+  {
+    "name": "Wireless Keyboard and Mouse",
+    "description": "Combo set for clutter-free workspace",
+    "price": 2500,
+    "category": "electronics"
+  },
+  {
+    "name": "Gaming Mouse",
+    "description": "High-precision mouse with adjustable DPI",
+    "price": 1800,
+    "category": "electronics"
+  },
+  {
+    "name": "Webcam HD",
+    "description": "HD webcam for online meetings and classes",
+    "price": 3200,
+    "category": "electronics"
+  },
+  {
+    "name": "External Hard Drive 1TB",
+    "description": "Portable storage device for backups",
+    "price": 5200,
+    "category": "electronics"
+  },
+  {
+    "name": "SSD 512GB",
+    "description": "Fast solid-state drive for laptops and PCs",
+    "price": 4800,
+    "category": "electronics"
+  },
+  {
+    "name": "Power Bank 10000mAh",
+    "description": "Portable charger with fast charging support",
+    "price": 2200,
+    "category": "electronics"
+  },
+  {
+    "name": "Power Bank 20000mAh",
+    "description": "High-capacity power bank for long trips",
+    "price": 3500,
+    "category": "electronics"
+  },
+  {
+    "name": "Smart TV 32 Inch",
+    "description": "HD smart TV with streaming apps",
+    "price": 16000,
+    "category": "electronics"
+  },
+  {
+    "name": "Smart TV 43 Inch",
+    "description": "Full HD smart TV with immersive display",
+    "price": 28000,
+    "category": "electronics"
+  },
+  {
+    "name": "WiFi Router",
+    "description": "High-speed router for home networks",
+    "price": 3200,
+    "category": "electronics"
+  },
+  {
+    "name": "Wireless Charger",
+    "description": "Fast wireless charging pad for smartphones",
+    "price": 1900,
+    "category": "electronics"
+  },
+  {
+    "name": "USB-C Hub",
+    "description": "Multi-port adapter for laptops",
+    "price": 2700,
+    "category": "electronics"
+  },
+  {
+    "name": "Laptop Cooling Pad",
+    "description": "Cooling stand to reduce laptop overheating",
+    "price": 1600,
+    "category": "electronics"
+  }
+]
