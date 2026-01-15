@@ -9,6 +9,16 @@ The objective of this project is to build a backend service that allows users to
 The application is built using **FastAPI** and demonstrates how modern NLP techniques like embeddings and vector databases can be used for intelligent search systems.
 
 ---
+SCREENSHOTS-
+<img width="1871" height="873" alt="Screenshot 2026-01-15 172506" src="https://github.com/user-attachments/assets/311e7644-ff7d-4d83-a67a-19b8c1301cbf" />
+<img width="1879" height="898" alt="Screenshot 2026-01-15 172603" src="https://github.com/user-attachments/assets/3010415c-5ea5-4e17-8ee5-69aa19ac8593" />
+<img width="1877" height="876" alt="Screenshot 2026-01-15 172623" src="https://github.com/user-attachments/assets/e388b365-023f-46aa-ba68-aeefee4a0571" />
+<img width="1864" height="454" alt="Screenshot 2026-01-15 172651" src="https://github.com/user-attachments/assets/6f1a2f65-55a9-42ad-a0f1-d68fedcc08b5" />
+<img width="1735" height="1026" alt="Screenshot 2026-01-15 172838" src="https://github.com/user-attachments/assets/931f61b2-b0d8-4df5-a6a4-fc38c26e760c" />
+
+
+
+
 
 ## 2. Architecture Summary
 
